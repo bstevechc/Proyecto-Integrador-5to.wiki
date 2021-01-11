@@ -13,9 +13,3 @@ Puedes leer el [readme](https://github.com/bstevechc/Proyecto-Integrador-5to/blo
 * [Morales Paul](https://github.com/pmoralesr8027)
 * Romo Joel
 * [Valencia Leyton](https://github.com/leytonvalencia)
-
-
-***
-
-***
-> > > 
