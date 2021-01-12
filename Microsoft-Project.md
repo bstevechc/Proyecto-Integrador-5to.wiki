@@ -7,7 +7,7 @@ En este archivo se presenta la organización cronológica que tiene nuestro proy
 Los jefes de proyecto y los miembros del equipo pueden usar Project para la web para planear y administrar el trabajo de cualquier tamaño.
 
 
-![](https://pin.it/4R2VAAY)
+https://pin.it/4R2VAAY
 
 
 
