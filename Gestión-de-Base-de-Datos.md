@@ -7,5 +7,5 @@
 ## Base dimensional
 ![Base dimensional](https://i.pinimg.com/564x/6c/86/26/6c862667e354a146e94544bed38dd235.jpg)
 
-## Se ha utilizado el siguiente repositorio de datos para la creación de la base de datos de transacciones usada en esta pagina.
-[https://www.cryptodatadownload.com/data/bitstamp/](BITSTAMP EXCHANGE DATA)
+### Se ha utilizado el siguiente repositorio de datos para la creación de la base de datos de transacciones usada en esta pagina.
+[BITSTAMP EXCHANGE DATA](https://www.cryptodatadownload.com/data/bitstamp/)
