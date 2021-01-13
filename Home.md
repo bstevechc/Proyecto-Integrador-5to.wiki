@@ -11,5 +11,5 @@ Puedes leer el [readme](https://github.com/bstevechc/Proyecto-Integrador-5to/blo
 ### Integrantes
 * [Chacón Bryan](https://github.com/bstevechc)
 * [Morales Paul](https://github.com/pmoralesr8027)
-* Romo Joel
+* [Romo Joel](https://github.com/joweloopz)
 * [Valencia Leyton](https://github.com/leytonvalencia)
